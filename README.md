@@ -1,12 +1,14 @@
 # 国内没有海外信用卡，怎么充值 ChatGPT Plus、Pro 和 Codex？
 
+> 新下单请使用新的第三方推广入口；已付款的旧订单、退款和售后仍按原订单通知处理，不要把旧订单号填到新站。
+
 很多国内用户想使用 ChatGPT Plus、ChatGPT Pro 或 Codex，真正卡住的往往不是账号注册，而是支付。
 
 官方订阅通常需要支持国际支付的银行卡。没有海外信用卡、不想申请虚拟卡，也不熟悉礼品卡流程，可以参考国内自助开通方式。
 
 爱续费入口：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 ## 一、充值前先选对套餐
 
@@ -50,7 +52,7 @@ Codex 更适合开发者，主要用于：
 
 当前可选方案可以在爱续费页面查看：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 ## 二、国内 ChatGPT 充值步骤
 
@@ -72,7 +74,7 @@ Codex 更适合开发者，主要用于：
 打开：
 
 ```text
-https://cwx.aixufei.com
+https://cwxaichong.com/
 ```
 
 进入页面后，选择 ChatGPT Plus、Pro、Codex 或其他需要的服务。
@@ -170,6 +172,6 @@ https://cwx.aixufei.com
 
 国内 ChatGPT 自助开通及订单查询入口：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 > 爱续费为第三方服务平台，并非 OpenAI 官方网站。具体套餐、价格、处理时间和售后规则，请以网站实时页面为准。
